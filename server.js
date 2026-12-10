@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const PORT = 3006;
+const PORT = 3010;
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DOWNLOAD_DIR = path.join(ROOT, 'downloads');
 const MAX_PARALLEL = 2;

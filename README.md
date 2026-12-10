@@ -5,7 +5,7 @@ Paste a URL, see every video on the page, download the ones you pick. Thin local
 ## Run
 
 ```powershell
-.\start_gotcha.ps1   # → http://localhost:3006
+.\start_gotcha.ps1   # → http://localhost:3010
 ```
 
 Needs Node 20+, `yt-dlp` and `ffmpeg` on PATH (`winget install yt-dlp.yt-dlp` pulls both). No npm dependencies.
